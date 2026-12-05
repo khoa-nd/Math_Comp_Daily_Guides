@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+# Source book is copyrighted - keep local only
+book.pdf
+*.pdf
